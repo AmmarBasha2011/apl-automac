@@ -1,0 +1,20 @@
+{
+  "name": "automac",
+  "package": "automac",
+  "version": "1.0.0",
+  "title": "مكتبة automac — مكتبة automac للغة APL للغة APL",
+  "description": "مكتبة automac للغة APL. كلمات عربية للغة APL تلف حزمة automac.",
+  "entry": "automac_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "automac"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "automac"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-automac"
+}
