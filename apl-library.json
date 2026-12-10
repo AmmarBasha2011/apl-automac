@@ -3,7 +3,7 @@
  "package": "automac",
  "version": "1.0.0",
  "title": "مكتبة automac للغة APL",
- "description": "مكتبة automac للغة APL. كلمات عربية للغة APL تلف حزمة automac.",
+ "description": "خط آلي لهندسة الميزات واختيارها في التعلم الآلي بأسماء عربية: تحليل الانحدار ورسم نتائجه.",
  "entry": "automac_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
